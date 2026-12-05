@@ -1,0 +1,11 @@
+[project]
+name = "spacex-launch-tracker"
+version = "0.1.0"
+description = "Terminal tracker for SpaceX launches with countdowns, history stats and Grok briefings (Launch Library 2)"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Lowe Malone"}]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
